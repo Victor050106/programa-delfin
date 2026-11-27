@@ -2,6 +2,8 @@
 
 Landing page para los estudiantes visitantes del **Programa Delfín** (estancia de investigación) en la Universidad Libre Seccional Barranquilla.
 
+🔗 **Sitio en vivo:** https://victor050106.github.io/programa-delfin/
+
 ## Qué incluye
 
 - **El Programa:** en qué consiste la estancia de investigación.
@@ -19,7 +21,9 @@ Landing page para los estudiantes visitantes del **Programa Delfín** (estancia 
 
 ## Cómo verlo
 
-No necesita instalación: clona el repositorio y abre `index.html` en el navegador.
+Está publicado con GitHub Pages: https://victor050106.github.io/programa-delfin/
+
+Para verlo en local no necesita instalación: clona el repositorio y abre `index.html` en el navegador.
 
 ```bash
 git clone https://github.com/Victor050106/programa-delfin.git
